@@ -8,12 +8,37 @@ const useWebKit=process.env.MEAL_BROWSER==='webkit';
 const root=path.resolve(process.env.STATIC_WEB_ROOT || 'dist/web');
 const url=process.env.MEAL_LIVE_URL || 'http://127.0.0.1:8779/';
 const output=path.resolve(process.env.MEAL_CAPTURE_DIR || 'private/meal-ui-preview'+(useWebKit?'/webkit':''));
+async function checkCalendarKeyboard(browser){
+  const page=await browser.newPage();
+  try{
+    await page.setContent('<button id="open">打开日历</button><div id="calendar"></div>');
+    await page.addScriptTag({path:path.join(__dirname,'../web/meal-calendar.js')});
+    await page.evaluate(()=>{
+      const calendar=window.MealCalendar.create({
+        container:document.getElementById('calendar'),
+        now:'2026-06-15',value:'2026-05-31',
+        onSelect:value=>{document.getElementById('open').textContent=value;},
+      });
+      document.getElementById('open').addEventListener('click',()=>calendar.open());
+    });
+    await page.locator('#open').click();
+    const next=page.getByRole('button',{name:'下一个月'});
+    await next.focus();
+    await page.keyboard.press('Enter');
+    assert.equal(await next.isDisabled(),true);
+    assert.equal(await page.evaluate(()=>document.activeElement.dataset.calendarDate),'2026-06-15');
+    await page.keyboard.press('ArrowLeft');
+    await page.keyboard.press('Enter');
+    assert.equal(await page.locator('#open').innerText(),'2026-06-14');
+  }finally{await page.close();}
+}
 async function main(){
   const server=process.env.MEAL_LIVE_URL?null:spawn(process.env.PYTHON || 'python',['-m','http.server','8779','--bind','127.0.0.1','--directory',root],{stdio:'ignore'});
   let browser;
   try{
     for(let i=0;i<50;i++){try{if((await fetch(url)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
     browser=await (useWebKit?webkit:chromium).launch({headless:true});fs.mkdirSync(output,{recursive:true});
+    if(!process.env.MEAL_LIVE_URL)await checkCalendarKeyboard(browser);
     const context=await browser.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true,locale:'zh-CN',timezoneId:'Asia/Shanghai',geolocation:{latitude:31.222,longitude:121.44},permissions:['geolocation']});
     await context.route('https://ipwho.is/**',route=>route.fulfill({json:{success:true,country_code:'CN',city:'上海',latitude:31.23,longitude:121.47}}));
     if(!process.env.MEAL_LIVE_URL)await context.route('**/api/health',route=>route.fulfill({json:{connected:false,capabilities:{connect:true,synced_orders:false}}}));

@@ -4100,8 +4100,12 @@ dialog::backdrop { background: #29221bd1; backdrop-filter: blur(3px); }
     }
     function changeMonth(amount, control) {
       try { active=shiftMonth(active,amount); } catch (error) { if(error instanceof RangeError)return;throw error; }
+      const current=currentDay();
+      if(!options.allowFuture && active>current)active=current;
       render(false);
-      container.querySelector(`[data-calendar-control="${control}"]`)?.focus();
+      const navigation=container.querySelector(`[data-calendar-control="${control}"]`);
+      if(navigation && !navigation.disabled)navigation.focus();
+      else container.querySelector(`[data-calendar-date="${active}"]`)?.focus();
     }
     function render(focusDay) {
       const view=parseDate(active), current=currentDay();
