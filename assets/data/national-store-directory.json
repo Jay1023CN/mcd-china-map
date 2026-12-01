@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T03:33:50.029436+00:00",
+  "generated_at": "2026-12-01T10:13:17.361202+00:00",
   "sources": {
     "mainland": {
       "url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo",
-      "collected_at": "2026-11-28T03:33:49.268592+00:00",
+      "collected_at": "2026-12-01T10:13:16.305111+00:00",
       "coverage": "all_verified_official_disclosure_pages"
     },
     "hong_kong": {
@@ -372,18 +372,18 @@
     }
   },
   "coverage": {
-    "total_stores": 9363,
-    "mainland_disclosure_rows": 8535,
-    "mainland_unique_stores": 8535,
-    "mainland_expected_pages": 1034,
-    "mainland_collected_pages": 1034,
+    "total_stores": 9410,
+    "mainland_disclosure_rows": 8582,
+    "mainland_unique_stores": 8582,
+    "mainland_expected_pages": 1038,
+    "mainland_collected_pages": 1038,
     "mainland_pagination_verified": true,
     "mainland_failed_pages": {},
     "mainland_pagination_changes": {},
     "mainland_duplicate_rows": 0,
     "mainland_with_address": 3621,
     "mainland_with_coordinates": 3611,
-    "mainland_city_count": 312,
+    "mainland_city_count": 313,
     "mainland_without_province": 0,
     "featured_stores": 31,
     "featured_without_unique_disclosure_match": [
@@ -1248,6 +1248,26 @@
       "address": "",
       "featured": false,
       "source_row": 2,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
+      "id": "cn:license:1410611-248869",
+      "code": "cn:license:1410611-248869",
+      "country_code": "CN",
+      "city": "三明市",
+      "name": "麦当劳三明尤溪县解放路沈城影院餐厅",
+      "official_publicity_ids": [
+        "1410611",
+        "248869"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E4%B8%89%E6%98%8E%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 3,
       "province_code": "350000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
     },
@@ -13651,6 +13671,63 @@
       "address": "",
       "featured": false,
       "source_row": 5,
+      "province_code": "310000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
+    },
+    {
+      "id": "cn:license:1450759",
+      "code": "cn:license:1450759",
+      "country_code": "CN",
+      "city": "上海市",
+      "name": "麦当劳上海奉贤书桂路蓝湾荟餐厅",
+      "official_publicity_ids": [
+        "1450759"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E4%B8%8A%E6%B5%B7%E5%B8%82&page=65",
+      "source": "official_publicity",
+      "source_page": 65,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 6,
+      "province_code": "310000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
+    },
+    {
+      "id": "cn:license:1450761",
+      "code": "cn:license:1450761",
+      "country_code": "CN",
+      "city": "上海市",
+      "name": "麦当劳上海唐镇利川路金桥装备园餐厅",
+      "official_publicity_ids": [
+        "1450761"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E4%B8%8A%E6%B5%B7%E5%B8%82&page=65",
+      "source": "official_publicity",
+      "source_page": 65,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
+      "province_code": "310000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
+    },
+    {
+      "id": "cn:license:1450762",
+      "code": "cn:license:1450762",
+      "country_code": "CN",
+      "city": "上海市",
+      "name": "麦当劳上海三林新上浦路社区中心餐厅",
+      "official_publicity_ids": [
+        "1450762"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E4%B8%8A%E6%B5%B7%E5%B8%82&page=65",
+      "source": "official_publicity",
+      "source_page": 65,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
       "province_code": "310000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
     },
@@ -29959,6 +30036,26 @@
         "precision": "store",
         "coordinate_system": "GCJ-02"
       }
+    },
+    {
+      "id": "cn:license:1951083-249725",
+      "code": "cn:license:1951083-249725",
+      "country_code": "CN",
+      "city": "保定市",
+      "name": "麦当劳涿州范阳中路第二中心医院餐厅",
+      "official_publicity_ids": [
+        "1951083",
+        "249725"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E4%BF%9D%E5%AE%9A%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 3,
+      "province_code": "130000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json"
     },
     {
       "id": "cn:license:3570065",
@@ -52032,6 +52129,45 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json"
     },
     {
+      "id": "cn:license:1960376",
+      "code": "cn:license:1960376",
+      "country_code": "CN",
+      "city": "十堰市",
+      "name": "麦当劳十堰经开华悦城餐厅",
+      "official_publicity_ids": [
+        "1960376"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%8D%81%E5%A0%B0%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
+      "province_code": "420000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json"
+    },
+    {
+      "id": "cn:license:1960377-248349",
+      "code": "cn:license:1960377-248349",
+      "country_code": "CN",
+      "city": "十堰市",
+      "name": "麦当劳十堰百强世纪城餐厅",
+      "official_publicity_ids": [
+        "1960377",
+        "248349"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%8D%81%E5%A0%B0%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
+      "province_code": "420000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json"
+    },
+    {
       "id": "cn:license:1990002",
       "code": "cn:license:1990002",
       "country_code": "CN",
@@ -56189,6 +56325,26 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json"
     },
     {
+      "id": "cn:license:1990804-248968",
+      "code": "cn:license:1990804-248968",
+      "country_code": "CN",
+      "city": "南京市",
+      "name": "麦当劳南京高淳潜心路餐厅",
+      "official_publicity_ids": [
+        "1990804",
+        "248968"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%8D%97%E4%BA%AC%E5%B8%82&page=22",
+      "source": "official_publicity",
+      "source_page": 22,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 1,
+      "province_code": "320000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/320000_full.json"
+    },
+    {
       "id": "cn:license:3450018",
       "code": "cn:license:3450018",
       "country_code": "CN",
@@ -58360,6 +58516,26 @@
       "address": "",
       "featured": false,
       "source_row": 3,
+      "province_code": "360000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json"
+    },
+    {
+      "id": "cn:license:1410603-249847",
+      "code": "cn:license:1410603-249847",
+      "country_code": "CN",
+      "city": "南昌市",
+      "name": "麦当劳南昌金沙大道中悦广场餐厅",
+      "official_publicity_ids": [
+        "1410603",
+        "249847"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%8D%97%E6%98%8C%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 4,
       "province_code": "360000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json"
     },
@@ -61338,6 +61514,25 @@
       "address": "",
       "featured": false,
       "source_row": 5,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
+      "id": "cn:license:1410596",
+      "code": "cn:license:1410596",
+      "country_code": "CN",
+      "city": "厦门市",
+      "name": "麦当劳厦门前埔东路(前景城2期)餐厅",
+      "official_publicity_ids": [
+        "1410596"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%8E%A6%E9%97%A8%E5%B8%82&page=12",
+      "source": "official_publicity",
+      "source_page": 12,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 6,
       "province_code": "350000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
     },
@@ -66125,6 +66320,44 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json"
     },
     {
+      "id": "cn:license:1980473",
+      "code": "cn:license:1980473",
+      "country_code": "CN",
+      "city": "呼和浩特市",
+      "name": "麦当劳呼和浩特盛乐国际机场出发层餐厅",
+      "official_publicity_ids": [
+        "1980473"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
+      "province_code": "150000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json"
+    },
+    {
+      "id": "cn:license:1980474",
+      "code": "cn:license:1980474",
+      "country_code": "CN",
+      "city": "呼和浩特市",
+      "name": "麦当劳呼和浩特盛乐国际机场到达层餐厅",
+      "official_publicity_ids": [
+        "1980474"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
+      "province_code": "150000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/150000_full.json"
+    },
+    {
       "id": "cn:license:1960041",
       "code": "cn:license:1960041",
       "country_code": "CN",
@@ -68239,6 +68472,26 @@
       }
     },
     {
+      "id": "cn:license:246677-3230495",
+      "code": "cn:license:246677-3230495",
+      "country_code": "CN",
+      "city": "哈尔滨市",
+      "name": "麦当劳哈尔滨学院路金色地标餐厅",
+      "official_publicity_ids": [
+        "246677",
+        "3230495"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82&page=6",
+      "source": "official_publicity",
+      "source_page": 6,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 10,
+      "province_code": "230000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/230000_full.json"
+    },
+    {
       "id": "cn:license:1980017",
       "code": "cn:license:1980017",
       "country_code": "CN",
@@ -70178,6 +70431,25 @@
       "address": "",
       "featured": false,
       "source_row": 8,
+      "province_code": "140000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json"
+    },
+    {
+      "id": "cn:license:1951086",
+      "code": "cn:license:1951086",
+      "country_code": "CN",
+      "city": "大同市",
+      "name": "麦当劳大同清远西街百盛购物中心餐厅",
+      "official_publicity_ids": [
+        "1951086"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%A4%A7%E5%90%8C%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 9,
       "province_code": "140000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json"
     },
@@ -78672,6 +78944,45 @@
       "address": "",
       "featured": false,
       "source_row": 9,
+      "province_code": "120000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
+    },
+    {
+      "id": "cn:license:1980472",
+      "code": "cn:license:1980472",
+      "country_code": "CN",
+      "city": "天津市",
+      "name": "麦当劳天津东七道中兴产业园餐厅",
+      "official_publicity_ids": [
+        "1980472"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%A4%A9%E6%B4%A5%E5%B8%82&page=27",
+      "source": "official_publicity",
+      "source_page": 27,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 10,
+      "province_code": "120000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
+    },
+    {
+      "id": "cn:license:1980480-231218",
+      "code": "cn:license:1980480-231218",
+      "country_code": "CN",
+      "city": "天津市",
+      "name": "麦当劳天津雅乐道FS得来速餐厅",
+      "official_publicity_ids": [
+        "1980480",
+        "231218"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%A4%A9%E6%B4%A5%E5%B8%82&page=28",
+      "source": "official_publicity",
+      "source_page": 28,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 1,
       "province_code": "120000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json"
     },
@@ -102393,6 +102704,26 @@
       }
     },
     {
+      "id": "cn:license:1401002-236935",
+      "code": "cn:license:1401002-236935",
+      "country_code": "CN",
+      "city": "广州市",
+      "name": "麦当劳广州白云大道北嘉福大厦餐厅",
+      "official_publicity_ids": [
+        "1401002",
+        "236935"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=51",
+      "source": "official_publicity",
+      "source_page": 51,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 10,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
       "id": "cn:license:212503",
       "code": "cn:license:212503",
       "country_code": "CN",
@@ -102401,13 +102732,13 @@
       "official_publicity_ids": [
         "212503"
       ],
-      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=51",
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=52",
       "source": "official_publicity",
-      "source_page": 51,
+      "source_page": 52,
       "disclosure_occurrences": 1,
       "address": "黄埔大道西601号暨南大学明湖楼",
       "featured": false,
-      "source_row": 10,
+      "source_row": 1,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州暨南大学明湖楼餐厅",
@@ -102438,7 +102769,7 @@
       "disclosure_occurrences": 1,
       "address": "东风中路362号颐德中心大厦103房、203房",
       "featured": false,
-      "source_row": 1,
+      "source_row": 2,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州东风中路颐德中心大厦餐厅",
@@ -102468,7 +102799,7 @@
       "disclosure_occurrences": 1,
       "address": "朱村街朱村大道东路432号自编号C15D幢二层自编101商铺",
       "featured": false,
-      "source_row": 2,
+      "source_row": 3,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州松田职业院桃蹊餐厅",
@@ -102498,7 +102829,7 @@
       "disclosure_occurrences": 1,
       "address": "泮塘路1号首层南侧物业",
       "featured": false,
-      "source_row": 3,
+      "source_row": 4,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州荔湾湖公园餐厅",
@@ -102528,7 +102859,7 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 4,
+      "source_row": 5,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -102547,7 +102878,7 @@
       "disclosure_occurrences": 1,
       "address": "仑头村北山岗脚1号首层自编01商铺",
       "featured": false,
-      "source_row": 5,
+      "source_row": 6,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州仑头路餐厅",
@@ -102578,7 +102909,7 @@
       "disclosure_occurrences": 1,
       "address": "香山大道55号首层自编101、102商铺",
       "featured": false,
-      "source_row": 6,
+      "source_row": 7,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州增城集润科技中心得来速餐厅",
@@ -102609,7 +102940,7 @@
       "disclosure_occurrences": 1,
       "address": "黄阁镇金茂西一街4号101房部分、102房",
       "featured": false,
-      "source_row": 7,
+      "source_row": 8,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州南沙金茂湾餐厅",
@@ -102639,7 +102970,7 @@
       "disclosure_occurrences": 1,
       "address": "石化路113号112铺207铺208铺",
       "featured": false,
-      "source_row": 8,
+      "source_row": 9,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州万科城市之光万科里餐厅",
@@ -102670,7 +103001,7 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 9,
+      "source_row": 10,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -102683,13 +103014,13 @@
       "official_publicity_ids": [
         "1401028"
       ],
-      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=52",
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=53",
       "source": "official_publicity",
-      "source_page": 52,
+      "source_page": 53,
       "disclosure_occurrences": 1,
       "address": "华洲路66号首层自编A109、A110、A111、A118号商铺",
       "featured": false,
-      "source_row": 10,
+      "source_row": 1,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州华洲路餐厅",
@@ -102719,7 +103050,7 @@
       "disclosure_occurrences": 1,
       "address": "汇星路163号/（香雪三路122号）广州香雪时光二层02、03A 房（自编2020、2021A  号铺）",
       "featured": false,
-      "source_row": 1,
+      "source_row": 2,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州香雪时光餐厅",
@@ -102750,7 +103081,7 @@
       "disclosure_occurrences": 1,
       "address": "大龙街广华南路75号1栋101商业(自编119、120、121、122号商铺)",
       "featured": false,
-      "source_row": 2,
+      "source_row": 3,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州番禺广华南路餐厅",
@@ -102780,7 +103111,7 @@
       "disclosure_occurrences": 1,
       "address": "宝岗大道1327号至1365号（单号）首层自编01号商铺",
       "featured": false,
-      "source_row": 3,
+      "source_row": 4,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州宝岗大道联星文化星城餐厅",
@@ -102810,7 +103141,7 @@
       "disclosure_occurrences": 1,
       "address": "小谷围街道大学城外环东路 280 号广东药科大学大学城校区生活区学生宿舍 6 栋、学生宿舍 7 栋之间餐饮店-001",
       "featured": false,
-      "source_row": 4,
+      "source_row": 5,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州药科大生活区餐厅",
@@ -102840,7 +103171,7 @@
       "disclosure_occurrences": 1,
       "address": "工业大道中路333号自编4号、5号商业办公楼B1-05商铺",
       "featured": false,
-      "source_row": 5,
+      "source_row": 6,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州燕岗华新广场餐厅",
@@ -102870,7 +103201,7 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 6,
+      "source_row": 7,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -102889,7 +103220,7 @@
       "disclosure_occurrences": 1,
       "address": "宝峰南路6号之五十一、五十二、五十三商铺",
       "featured": false,
-      "source_row": 7,
+      "source_row": 8,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州狮岭宝峰南路联合广场餐厅",
@@ -102920,7 +103251,7 @@
       "disclosure_occurrences": 1,
       "address": "新塘镇乐益天地一层L132号商铺",
       "featured": false,
-      "source_row": 8,
+      "source_row": 9,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州新塘乐益天地餐厅",
@@ -102951,7 +103282,7 @@
       "disclosure_occurrences": 1,
       "address": "黄石街江夏北中路1号首层自编1001号商铺，二层自编201号商铺",
       "featured": false,
-      "source_row": 9,
+      "source_row": 10,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州白云江夏北中路餐厅",
@@ -102976,13 +103307,13 @@
         "1401050",
         "212299"
       ],
-      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=53",
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=54",
       "source": "official_publicity",
-      "source_page": 53,
+      "source_page": 54,
       "disclosure_occurrences": 1,
       "address": "东风东路808号华宫大厦主楼104、202、203房",
       "featured": false,
-      "source_row": 10,
+      "source_row": 1,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州东风东路华宫大厦餐厅",
@@ -103012,7 +103343,7 @@
       "disclosure_occurrences": 1,
       "address": "街口街城南三巷10号119号、10号120号、10号121号商铺",
       "featured": false,
-      "source_row": 1,
+      "source_row": 2,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州从化河滨广场餐厅",
@@ -103043,7 +103374,7 @@
       "disclosure_occurrences": 1,
       "address": "花都兰花路39号广州泛悦汇1F-16、1F-17、1F-18",
       "featured": false,
-      "source_row": 2,
+      "source_row": 3,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州电建泛悦汇餐厅",
@@ -103074,7 +103405,7 @@
       "disclosure_occurrences": 1,
       "address": "庆顺一街1号101房1铺",
       "featured": false,
-      "source_row": 3,
+      "source_row": 4,
       "province_code": "440000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳广州南沙庆盛安置区餐厅",
@@ -103088,6 +103419,25 @@
         "precision": "store",
         "coordinate_system": "GCJ-02"
       }
+    },
+    {
+      "id": "cn:license:1401063",
+      "code": "cn:license:1401063",
+      "country_code": "CN",
+      "city": "广州市",
+      "name": "麦当劳广州花都空港万民城餐厅",
+      "official_publicity_ids": [
+        "1401063"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%B9%BF%E5%B7%9E%E5%B8%82&page=54",
+      "source": "official_publicity",
+      "source_page": 54,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
     {
       "id": "cn:license:1401065-236606",
@@ -103105,7 +103455,7 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 4,
+      "source_row": 6,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -103125,7 +103475,7 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 5,
+      "source_row": 7,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -104066,6 +104416,26 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json"
     },
     {
+      "id": "cn:license:1951078-249192",
+      "code": "cn:license:1951078-249192",
+      "country_code": "CN",
+      "city": "廊坊市",
+      "name": "麦当劳廊坊银河南路(红星美凯龙)得来速餐厅",
+      "official_publicity_ids": [
+        "1951078",
+        "249192"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%BB%8A%E5%9D%8A%E5%B8%82&page=5",
+      "source": "official_publicity",
+      "source_page": 5,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
+      "province_code": "130000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json"
+    },
+    {
       "id": "cn:license:1960637",
       "code": "cn:license:1960637",
       "country_code": "CN",
@@ -104180,6 +104550,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json"
     },
     {
+      "id": "cn:license:3230496",
+      "code": "cn:license:3230496",
+      "country_code": "CN",
+      "city": "延边朝鲜族自治州",
+      "name": "麦当劳延吉市延河路万达广场餐厅",
+      "official_publicity_ids": [
+        "3230496"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%BB%B6%E8%BE%B9%E6%9C%9D%E9%B2%9C%E6%97%8F%E8%87%AA%E6%B2%BB%E5%B7%9E&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "220000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/220000_full.json"
+    },
+    {
       "id": "cn:license:3560054",
       "code": "cn:license:3560054",
       "country_code": "CN",
@@ -104214,6 +104603,25 @@
       "address": "",
       "featured": false,
       "source_row": 2,
+      "province_code": "410000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json"
+    },
+    {
+      "id": "cn:license:3560152",
+      "code": "cn:license:3560152",
+      "country_code": "CN",
+      "city": "开封市",
+      "name": "麦当劳开封亿多奥特莱斯餐厅",
+      "official_publicity_ids": [
+        "3560152"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%BC%80%E5%B0%81%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 3,
       "province_code": "410000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/410000_full.json"
     },
@@ -104423,6 +104831,26 @@
       "address": "",
       "featured": false,
       "source_row": 1,
+      "province_code": "130000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json"
+    },
+    {
+      "id": "cn:license:1951084-250582",
+      "code": "cn:license:1951084-250582",
+      "country_code": "CN",
+      "city": "张家口市",
+      "name": "麦当劳张家口张北县餐厅",
+      "official_publicity_ids": [
+        "1951084",
+        "250582"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E5%BC%A0%E5%AE%B6%E5%8F%A3%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 2,
       "province_code": "130000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/130000_full.json"
     },
@@ -119401,6 +119829,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json"
     },
     {
+      "id": "cn:license:1410609",
+      "code": "cn:license:1410609",
+      "country_code": "CN",
+      "city": "景德镇市",
+      "name": "麦当劳景德镇金和汇景餐厅",
+      "official_publicity_ids": [
+        "1410609"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%99%AF%E5%BE%B7%E9%95%87%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 4,
+      "province_code": "360000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/360000_full.json"
+    },
+    {
       "id": "cn:license:3570038",
       "code": "cn:license:3570038",
       "country_code": "CN",
@@ -127732,6 +128179,26 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
     },
     {
+      "id": "cn:license:202660-3330791",
+      "code": "cn:license:202660-3330791",
+      "country_code": "CN",
+      "city": "杭州市",
+      "name": "麦当劳杭州钱江世纪城博地中心餐厅",
+      "official_publicity_ids": [
+        "202660",
+        "3330791"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%9D%AD%E5%B7%9E%E5%B8%82&page=28",
+      "source": "official_publicity",
+      "source_page": 28,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 2,
+      "province_code": "330000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
+    },
+    {
       "id": "cn:license:3230316",
       "code": "cn:license:3230316",
       "country_code": "CN",
@@ -129298,6 +129765,25 @@
       "address": "",
       "featured": false,
       "source_row": 6,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
+      "id": "cn:license:1401076",
+      "code": "cn:license:1401076",
+      "country_code": "CN",
+      "city": "梅州市",
+      "name": "麦当劳梅州五华华城镇餐厅",
+      "official_publicity_ids": [
+        "1401076"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%A2%85%E5%B7%9E%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -134429,6 +134915,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json"
     },
     {
+      "id": "cn:license:1960374",
+      "code": "cn:license:1960374",
+      "country_code": "CN",
+      "city": "武汉市",
+      "name": "麦当劳武汉季佳里官塘角餐厅",
+      "official_publicity_ids": [
+        "1960374"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%AD%A6%E6%B1%89%E5%B8%82&page=25",
+      "source": "official_publicity",
+      "source_page": 25,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "420000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/420000_full.json"
+    },
+    {
       "id": "cn:license:3570189",
       "code": "cn:license:3570189",
       "country_code": "CN",
@@ -135989,6 +136494,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
     {
+      "id": "cn:license:1401074",
+      "code": "cn:license:1401074",
+      "country_code": "CN",
+      "city": "汕头市",
+      "name": "麦当劳汕头大学桑浦山校区餐厅",
+      "official_publicity_ids": [
+        "1401074"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B1%95%E5%A4%B4%E5%B8%82&page=7",
+      "source": "official_publicity",
+      "source_page": 7,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
       "id": "cn:license:1401077",
       "code": "cn:license:1401077",
       "country_code": "CN",
@@ -136003,7 +136527,26 @@
       "disclosure_occurrences": 1,
       "address": "",
       "featured": false,
-      "source_row": 5,
+      "source_row": 6,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
+      "id": "cn:license:1401085",
+      "code": "cn:license:1401085",
+      "country_code": "CN",
+      "city": "汕头市",
+      "name": "麦当劳汕头谷饶国际纺织城餐厅",
+      "official_publicity_ids": [
+        "1401085"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B1%95%E5%A4%B4%E5%B8%82&page=7",
+      "source": "official_publicity",
+      "source_page": 7,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -136500,6 +137043,44 @@
       "address": "",
       "featured": false,
       "source_row": 6,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
+      "id": "cn:license:1401081",
+      "code": "cn:license:1401081",
+      "country_code": "CN",
+      "city": "汕尾市",
+      "name": "麦当劳汕尾陆河大道恒泰嘉园餐厅",
+      "official_publicity_ids": [
+        "1401081"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B1%95%E5%B0%BE%E5%B8%82&page=3",
+      "source": "official_publicity",
+      "source_page": 3,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
+      "id": "cn:license:1401084",
+      "code": "cn:license:1401084",
+      "country_code": "CN",
+      "city": "汕尾市",
+      "name": "麦当劳汕尾海丰同发酒楼餐厅",
+      "official_publicity_ids": [
+        "1401084"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B1%95%E5%B0%BE%E5%B8%82&page=3",
+      "source": "official_publicity",
+      "source_page": 3,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
       "province_code": "440000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
     },
@@ -140307,6 +140888,25 @@
       }
     },
     {
+      "id": "cn:license:1401080",
+      "code": "cn:license:1401080",
+      "country_code": "CN",
+      "city": "河源市",
+      "name": "麦当劳河源宝源路比华利餐厅",
+      "official_publicity_ids": [
+        "1401080"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B2%B3%E6%BA%90%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
       "id": "cn:license:1410015",
       "code": "cn:license:1410015",
       "country_code": "CN",
@@ -141906,6 +142506,26 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
     },
     {
+      "id": "cn:license:1410602-238838",
+      "code": "cn:license:1410602-238838",
+      "country_code": "CN",
+      "city": "泉州市",
+      "name": "麦当劳泉州丰泽区丰海路莲花中心餐厅",
+      "official_publicity_ids": [
+        "1410602",
+        "238838"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B3%89%E5%B7%9E%E5%B8%82&page=8",
+      "source": "official_publicity",
+      "source_page": 8,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 9,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
       "id": "cn:license:3350015",
       "code": "cn:license:3350015",
       "country_code": "CN",
@@ -142173,6 +142793,25 @@
       "address": "",
       "featured": false,
       "source_row": 4,
+      "province_code": "370000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
+    },
+    {
+      "id": "cn:license:3350403",
+      "code": "cn:license:3350403",
+      "country_code": "CN",
+      "city": "泰安市",
+      "name": "麦当劳泰安万达餐厅",
+      "official_publicity_ids": [
+        "3350403"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B3%B0%E5%AE%89%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
       "province_code": "370000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
     },
@@ -145330,6 +145969,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
     },
     {
+      "id": "cn:license:249686",
+      "code": "cn:license:249686",
+      "country_code": "CN",
+      "city": "济宁市",
+      "name": "麦当劳济宁曲阜万嘉旺生活超市IS餐厅",
+      "official_publicity_ids": [
+        "249686"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B5%8E%E5%AE%81%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 6,
+      "province_code": "370000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
+    },
+    {
       "id": "cn:license:1420073",
       "code": "cn:license:1420073",
       "country_code": "CN",
@@ -146609,6 +147267,25 @@
       }
     },
     {
+      "id": "cn:license:1421213",
+      "code": "cn:license:1421213",
+      "country_code": "CN",
+      "city": "海口市",
+      "name": "麦当劳海口桂林洋博学里餐厅",
+      "official_publicity_ids": [
+        "1421213"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B5%B7%E5%8F%A3%E5%B8%82&page=5",
+      "source": "official_publicity",
+      "source_page": 5,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 4,
+      "province_code": "460000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/460000_full.json"
+    },
+    {
       "id": "cn:license:1421255",
       "code": "cn:license:1421255",
       "country_code": "CN",
@@ -146623,7 +147300,7 @@
       "disclosure_occurrences": 1,
       "address": "文坛路2号海南工商职业学院内一食堂1楼1号铺",
       "featured": false,
-      "source_row": 4,
+      "source_row": 5,
       "province_code": "460000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳海口海南工商职业学院第一食堂餐厅",
@@ -146653,7 +147330,7 @@
       "disclosure_occurrences": 1,
       "address": "海南大学海甸校区流芳路拾光里商业街4-5号铺",
       "featured": false,
-      "source_row": 5,
+      "source_row": 6,
       "province_code": "460000",
       "province_source": "official_locator_adcode",
       "locator_name": "麦当劳海口海南大学拾光里商业街餐厅",
@@ -162000,6 +162677,26 @@
       }
     },
     {
+      "id": "cn:license:1421291-222572",
+      "code": "cn:license:1421291-222572",
+      "country_code": "CN",
+      "city": "湛江市",
+      "name": "麦当劳湛江鑫海华庭餐厅",
+      "official_publicity_ids": [
+        "1421291",
+        "222572"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E6%B9%9B%E6%B1%9F%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 1,
+      "province_code": "440000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/440000_full.json"
+    },
+    {
       "id": "cn:license:3500009",
       "code": "cn:license:3500009",
       "country_code": "CN",
@@ -171937,6 +172634,45 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
     },
     {
+      "id": "cn:license:1410604",
+      "code": "cn:license:1410604",
+      "country_code": "CN",
+      "city": "福州市",
+      "name": "麦当劳福州台江区鳌头路榕发悦动广场餐厅",
+      "official_publicity_ids": [
+        "1410604"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E7%A6%8F%E5%B7%9E%E5%B8%82&page=15",
+      "source": "official_publicity",
+      "source_page": 15,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 4,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
+      "id": "cn:license:1410605-240323",
+      "code": "cn:license:1410605-240323",
+      "country_code": "CN",
+      "city": "福州市",
+      "name": "麦当劳福州台江区和樾锦街里餐厅",
+      "official_publicity_ids": [
+        "1410605",
+        "240323"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E7%A6%8F%E5%B7%9E%E5%B8%82&page=15",
+      "source": "official_publicity",
+      "source_page": 15,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
       "id": "cn:license:1980030",
       "code": "cn:license:1980030",
       "country_code": "CN",
@@ -173029,6 +173765,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
     },
     {
+      "id": "cn:license:3330790",
+      "code": "cn:license:3330790",
+      "country_code": "CN",
+      "city": "绍兴市",
+      "name": "麦当劳绍兴越城区颐高广场餐厅",
+      "official_publicity_ids": [
+        "3330790"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E7%BB%8D%E5%85%B4%E5%B8%82&page=4",
+      "source": "official_publicity",
+      "source_page": 4,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 9,
+      "province_code": "330000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
+    },
+    {
       "id": "cn:license:3230193",
       "code": "cn:license:3230193",
       "country_code": "CN",
@@ -173438,6 +174193,25 @@
       "address": "",
       "featured": false,
       "source_row": 6,
+      "province_code": "370000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
+    },
+    {
+      "id": "cn:license:3350391",
+      "code": "cn:license:3350391",
+      "country_code": "CN",
+      "city": "聊城市",
+      "name": "麦当劳聊城东阿振华IS餐厅",
+      "official_publicity_ids": [
+        "3350391"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E8%81%8A%E5%9F%8E%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 7,
       "province_code": "370000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/370000_full.json"
     },
@@ -180482,6 +181256,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
     },
     {
+      "id": "cn:license:236178",
+      "code": "cn:license:236178",
+      "country_code": "CN",
+      "city": "衢州市",
+      "name": "麦当劳衢州常山东方写字楼餐厅",
+      "official_publicity_ids": [
+        "236178"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E8%A1%A2%E5%B7%9E%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
+      "province_code": "330000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
+    },
+    {
       "id": "cn:license:1960017",
       "code": "cn:license:1960017",
       "country_code": "CN",
@@ -185194,6 +185987,25 @@
       "address": "",
       "featured": false,
       "source_row": 8,
+      "province_code": "510000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json"
+    },
+    {
+      "id": "cn:license:3450430",
+      "code": "cn:license:3450430",
+      "country_code": "CN",
+      "city": "达州市",
+      "name": "麦当劳达州大竹迎宾路(新天地)餐厅",
+      "official_publicity_ids": [
+        "3450430"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E8%BE%BE%E5%B7%9E%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 9,
       "province_code": "510000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/510000_full.json"
     },
@@ -191714,6 +192526,25 @@
       "source_row": 6,
       "province_code": "330000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/330000_full.json"
+    },
+    {
+      "id": "cn:license:5170036",
+      "code": "cn:license:5170036",
+      "country_code": "CN",
+      "city": "金昌市",
+      "name": "麦当劳金昌镍都大厦餐厅",
+      "official_publicity_ids": [
+        "5170036"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E9%87%91%E6%98%8C%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 1,
+      "province_code": "620000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/620000_full.json"
     },
     {
       "id": "cn:license:3570024",
@@ -199007,6 +199838,25 @@
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json"
     },
     {
+      "id": "cn:license:3390307",
+      "code": "cn:license:3390307",
+      "country_code": "CN",
+      "city": "长沙市",
+      "name": "麦当劳长沙东九路餐厅",
+      "official_publicity_ids": [
+        "3390307"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E9%95%BF%E6%B2%99%E5%B8%82&page=15",
+      "source": "official_publicity",
+      "source_page": 15,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 8,
+      "province_code": "430000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/430000_full.json"
+    },
+    {
       "id": "cn:license:1950380",
       "code": "cn:license:1950380",
       "country_code": "CN",
@@ -199127,6 +199977,26 @@
         "precision": "store",
         "coordinate_system": "GCJ-02"
       }
+    },
+    {
+      "id": "cn:license:1951087-235602",
+      "code": "cn:license:1951087-235602",
+      "country_code": "CN",
+      "city": "长治市",
+      "name": "麦当劳长治君汇活力城得来速餐厅",
+      "official_publicity_ids": [
+        "1951087",
+        "235602"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E9%95%BF%E6%B2%BB%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 5,
+      "province_code": "140000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/140000_full.json"
     },
     {
       "id": "cn:license:3230198",
@@ -202107,6 +202977,25 @@
       }
     },
     {
+      "id": "cn:license:3230499",
+      "code": "cn:license:3230499",
+      "country_code": "CN",
+      "city": "鞍山市",
+      "name": "麦当劳鞍山鞍千路高新万科城餐厅",
+      "official_publicity_ids": [
+        "3230499"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E9%9E%8D%E5%B1%B1%E5%B8%82&page=1",
+      "source": "official_publicity",
+      "source_page": 1,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 6,
+      "province_code": "210000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/210000_full.json"
+    },
+    {
       "id": "cn:license:1400083",
       "code": "cn:license:1400083",
       "country_code": "CN",
@@ -203462,6 +204351,25 @@
       "address": "",
       "featured": false,
       "source_row": 1,
+      "province_code": "350000",
+      "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
+    },
+    {
+      "id": "cn:license:1410608",
+      "code": "cn:license:1410608",
+      "country_code": "CN",
+      "city": "龙岩市",
+      "name": "麦当劳龙岩龙腾路(龙腾宾馆)餐厅",
+      "official_publicity_ids": [
+        "1410608"
+      ],
+      "source_url": "https://www.mcdonalds.com.cn/index/quality/deliveryinfo?data%5BSearch%5D%5Bcity%5D=%E9%BE%99%E5%B2%A9%E5%B8%82&page=2",
+      "source": "official_publicity",
+      "source_page": 2,
+      "disclosure_occurrences": 1,
+      "address": "",
+      "featured": false,
+      "source_row": 2,
       "province_code": "350000",
       "province_source": "https://geo.datav.aliyun.com/areas_v3/bound/350000_full.json"
     },
