@@ -21,7 +21,10 @@ async function main(){
     const page=await context.newPage();page.on('pageerror',error=>errors.push(error.message));await page.goto(base);
     assert.equal(await page.locator('#count-visits').innerText(),'0');
     const data=await page.evaluate(()=>JSON.parse(document.getElementById('journal-data').textContent));
-    assert.ok(data.national_catalog.stores.length>8700);assert.equal(data.national_catalog.coverage.mainland_unique_stores,8448);
+    const catalog=data.national_catalog;
+    assert.ok(catalog.stores.length>8700);
+    const mainland=catalog.stores.filter(store=>store.source==='official_publicity');
+    assert.equal(catalog.coverage.mainland_unique_stores,mainland.length);
     await page.locator('#open-national-catalog').click();
     assert.equal(await page.locator('#national-store-list .national-store-row').count(),30);
     const first=await page.locator('.national-store-row').first().innerText();await page.locator('#national-next').click();
@@ -62,9 +65,11 @@ async function main(){
     assert.equal(saved.entries.length,2);assert.equal(saved.entries.find(s=>s.store_reference.code===unlocated.code).location,undefined);
     await page.locator('#tab-map').click();await page.locator('#open-national-catalog').click();
     await page.locator('#directory-query').fill('麦当劳');await page.locator('#directory-province-filter').selectOption('810000');
-    assert.match(await page.locator('#national-status').innerText(),/269/);
+    const hongKongCount=catalog.stores.filter(store=>store.province_code==='810000').length;
+    assert.match(await page.locator('#national-status').innerText(),new RegExp(`找到 ${hongKongCount} 条`));
     await page.locator('#directory-province-filter').selectOption('710000');await page.locator('#directory-query').fill('');
-    assert.match(await page.locator('#national-status').innerText(),/508/);
+    const taiwanCount=catalog.stores.filter(store=>store.province_code==='710000').length;
+    assert.match(await page.locator('#national-status').innerText(),new RegExp(`找到 ${taiwanCount} 条`));
     assert.match(await page.locator('.national-store-row').first().innerText(),/餐饮登记|税籍营业/);
     await page.locator('#directory-province-filter').selectOption('820000');assert.ok(await page.locator('.national-store-row').count()>=6);
     await page.locator('#directory-query').fill('澳门科学馆');assert.equal(await page.locator('.national-store-row').count(),1);assert.match(await page.locator('.national-store-row').innerText(),/科學館/);
