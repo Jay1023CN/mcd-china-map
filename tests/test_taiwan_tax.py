@@ -77,15 +77,26 @@ class TaxTests(unittest.TestCase):
         self.assertEqual(len(result['excluded']),1)
         self.assertNotIn('99999999',json.dumps(result))
 
-    def test_real_snapshot_has_unique_tax_ids_and_preserves_all_existing_directory_ids(self):
+    def test_real_snapshot_has_unique_tax_ids_and_preserves_taiwan_registration_ids(self):
         source=json.loads((ROOT/'assets/data/taiwan-operating-tax-registration.json').read_text(encoding='utf-8'))
+        tax_ids={row['統一編號'] for row in source['rows']}
         self.assertEqual(len(source['rows']),409)
-        self.assertEqual(len({r['統一編號'] for r in source['rows']}),409)
+        self.assertEqual(len(tax_ids),409)
         catalog=json.loads((ROOT/'assets/data/national-store-directory.json').read_text(encoding='utf-8'))
         self.assertEqual(catalog['sources']['taiwan']['operating_tax_matched_records'],172)
         self.assertEqual(catalog['sources']['taiwan']['tax_branch_names_added'],54)
         self.assertEqual(catalog['sources']['taiwan']['named_registration_records'],265)
-        self.assertEqual(len(catalog['stores']),9276)
+        stores=catalog['stores']
+        self.assertEqual(len({store['id'] for store in stores}),len(stores))
+        registrations=json.loads((ROOT/'docs/growth-assets/national-store-research/taiwan-food-restaurant-registration.json').read_text(encoding='utf-8'))
+        expected_ids={'tw:fda:'+row['食品業者登錄字號'] for row in registrations['rows']
+                      if row.get('登錄項目')=='餐飲場所' and row.get('公司統一編號')=='12411160'}
+        taiwan_stores=[store for store in stores if store['source']=='taiwan_food_restaurant_registration']
+        self.assertEqual({store['id'] for store in taiwan_stores},expected_ids)
+        matched_ids=[store['tax_registration_id'] for store in taiwan_stores if 'tax_registration_id' in store]
+        self.assertEqual(len(set(matched_ids)),len(matched_ids))
+        self.assertEqual(len(matched_ids),catalog['sources']['taiwan']['operating_tax_matched_records'])
+        self.assertTrue(set(matched_ids)<=tax_ids)
 
 
 if __name__ == '__main__':unittest.main()

@@ -87,9 +87,13 @@ async function main(){
     await page.waitForFunction(()=>[...document.querySelectorAll('#meal-menu-products img')].some(img=>img.naturalWidth>0),null,{timeout:15000});
     await page.screenshot({path:path.join(output,'menu-mobile.png'),fullPage:false});
     await page.locator('#meal-menu-categories button').filter({hasText:/^套餐$/}).click();
-    const comboButtons=page.locator('#meal-menu-products button');
-    assert.ok(await comboButtons.count()>=10,'the synced catalogue should include the expanded official combo menu');
-    assert.ok((await comboButtons.allTextContents()).some(text=>text.includes('龙焰鸡腿堡三件套')),'the current official combo should be available');
+    const catalog=require('../assets/data/meal-catalog.json');
+    const combos=catalog.items.filter(item=>item.category==='combos' || item.categories?.includes('combos'));
+    assert.ok(combos.length>0,'the synced catalogue should contain combo meals');
+    const shownCombos=await page.locator('#meal-menu-products button[data-food]').evaluateAll(
+      buttons=>buttons.map(button=>button.dataset.food),
+    );
+    assert.deepEqual(shownCombos.sort(),combos.map(({name})=>name).sort());
     await page.locator('#meal-menu-sort').selectOption('frequency');
     await page.locator('#meal-menu-done').click();
 

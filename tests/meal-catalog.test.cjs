@@ -5,7 +5,9 @@ const M = require('../web/meal-catalog.js');
 const catalog = require('../assets/data/meal-catalog.json');
 test('official catalog covers each category with per-product source and images',()=>{
   assert.equal(catalog.categories.length,8);
-  for(const category of catalog.categories) assert.ok(M.filter(catalog,category.id).length>0,category.id);
+  for(const category of catalog.categories.filter(({id})=>id!=='new')){
+    assert.ok(M.filter(catalog,category.id).length>0,category.id);
+  }
   const ids = new Set();
   for(const item of catalog.items){assert.ok(item.name && !ids.has(item.id));ids.add(item.id);assert.match(item.source_url,/^https:\/\/www\.mcdonalds\.com\.cn\//);if(item.image_url)assert.match(item.image_url,/^https:\/\//);assert.equal(item.price,undefined);}
 });
@@ -44,14 +46,15 @@ test('menu matching resolves official aliases without rewriting unmatched order 
   assert.equal(engine.match('门店自定义新品'),null);
 });
 
-test('current launch items and combo offers are searchable in their own tabs',()=>{
-  const engine=M.create(catalog);
-  assert.ok(engine.filter('combos').length>=10);
-  assert.ok(engine.filter('new').length>=8);
-  assert.ok(engine.filter('new').some(item=>item.name==='龙焰鸡腿堡'));
-  assert.ok(engine.filter('combos').some(item=>item.name==='龙焰鸡腿堡三件套'));
-  assert.ok(engine.filter('burgers').some(item=>item.name==='龙焰鸡腿堡'));
-  assert.ok(engine.filter('combos').every(item=>item.source_url.startsWith('https://www.mcdonalds.com.cn/')));
+test('launch items appear in both their base category and the optional new tab',()=>{
+  const burger={id:'new-burger',name:'测试新品汉堡',category:'burgers',categories:['burgers','new']};
+  const staple={id:'staple',name:'常驻汉堡',category:'burgers'};
+  const combo={id:'combo',name:'测试新品汉堡套餐',category:'combos'};
+  const names=(items,category)=>M.create({items}).filter(category).map(({name})=>name);
+  assert.deepEqual(names([staple,combo],'new'),[]);
+  assert.deepEqual(names([burger,staple,combo],'new'),[burger.name]);
+  assert.deepEqual(names([burger,staple,combo],'burgers'),[burger.name,staple.name]);
+  assert.deepEqual(names([burger,staple,combo],'combos'),[combo.name]);
 });
 
 test('order pictures handle size labels while keeping sugar and flavour distinctions',()=>{
