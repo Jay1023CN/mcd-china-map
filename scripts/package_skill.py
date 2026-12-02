@@ -83,6 +83,8 @@ FILES = (
     "assets/data/china-provinces.json", "assets/data/china-cities.json",
     "assets/data/LICENSE-world.txt", "assets/data/CHINA-SOURCES.md", "assets/data/store-directory.json", "assets/data/STORE-SOURCES.md",
     "assets/fonts/source.css", "assets/fonts/dm-mono-source.css",
+    "assets/fonts/google-sans-source.css", "assets/fonts/google-sans-0.woff2",
+    "assets/fonts/google-sans-1.woff2", "assets/fonts/GoogleSans-OFL.txt",
     "assets/fonts/noto-display-0.ttf", "assets/fonts/noto-display-1.ttf",
     "assets/fonts/noto-display-2.ttf", "assets/fonts/noto-display-3.ttf",
     "assets/fonts/dm-mono-0.ttf", "assets/fonts/dm-mono-1.ttf",

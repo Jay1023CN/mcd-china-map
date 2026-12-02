@@ -16,8 +16,14 @@ def asset_uri(name: str) -> str:
 
 @lru_cache(maxsize=1)
 def font_faces() -> str:
-    blocks = []
-    for source, prefix in [("source.css", "noto-display"), ("dm-mono-source.css", "dm-mono")]:
+    # Keep the full font notice with both embedded and externalized web builds.
+    google_sans_license = (ROOT / "assets/fonts/GoogleSans-OFL.txt").read_text(encoding="utf-8").strip()
+    blocks = [f"/*\n{google_sans_license}\n*/"]
+    for source, prefix in [
+        ("google-sans-source.css", "google-sans"),
+        ("source.css", "noto-display"),
+        ("dm-mono-source.css", "dm-mono"),
+    ]:
         css = (ROOT / "assets/fonts" / source).read_text(encoding='utf-8')
         urls = list(dict.fromkeys(re.findall(r"url\((https:[^)]+)\)", css)))
         for index, url in enumerate(urls):
