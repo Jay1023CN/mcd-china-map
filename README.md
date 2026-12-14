@@ -1,6 +1,6 @@
 # 把麦当劳吃成一张中国地图
 
-<p align="center"><img src="https://raw.githubusercontent.com/Jay1023CN/mcd-china-map/main/docs/readme-assets/cover-v1.png" alt="麦麦中国地图项目封面" width="960"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/Jay1023CN/mcd-china-map/main/docs/readme-assets/banner.svg" alt="把麦当劳吃成一张中国地图：9,276 条公开门店资料，31 家精选门店分布在 21 座城市" width="960"></p>
 
 <p align="center">在完整中国地图上找门店、看实景照片；首页优先展示所在城市的精选门店照片，并持续轮换。手动记下一餐，或连接自己的订单，把每次探店留成一页手账。</p>
 
