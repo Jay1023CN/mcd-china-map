@@ -66,7 +66,7 @@ FILES = (
     "docs/china-demo.html", "docs/china-preview.png", "docs/share-card-paper.png", "docs/share-card-red.png", "docs/memory-card-preview.png",
     "docs/discovery-preview.png",
     "docs/wishlist-planner-preview.png", "docs/wishlist-planner-mobile.png", "docs/ROADMAP.md",
-    "docs/readme-assets/cover-v1.png", "docs/readme-assets/open-web.svg", "docs/readme-assets/download-local.svg",
+    "docs/readme-assets/cover-v1.png", "docs/readme-assets/banner.svg", "docs/readme-assets/open-web.svg", "docs/readme-assets/download-local.svg",
     "docs/readme-assets/share-heading.svg", "docs/readme-assets/stores-heading.svg", "docs/readme-assets/plans-heading.svg",
     "docs/readme-assets/share-heading-mobile.svg", "docs/readme-assets/stores-heading-mobile.svg", "docs/readme-assets/plans-heading-mobile.svg",
     "docs/readme-assets/collections-heading.svg", "docs/readme-assets/collections-heading-mobile.svg",

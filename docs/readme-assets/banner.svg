@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+<title id="title">把麦当劳吃成一张中国地图</title>
+<desc id="desc">在完整中国地图上找门店、看实景照片，把每一餐拼成手账。图钉依次落下，虚线路线在门店之间流动。</desc>
+<defs>
+<pattern id="mdots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="9.0" cy="9.0" r="1.6" fill="#e7cdb4"/></pattern><filter id="msd" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#7a3b1f" flood-opacity=".16"/></filter>
+</defs>
+<style>
+.r1,.r2,.r3,.r4,.r5{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
+.r2{animation-delay:.12s}.r3{animation-delay:.24s}.r4{animation-delay:.36s}.r5{animation-delay:.5s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.fb{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.route{stroke-dasharray:8 10;animation:route 1.6s linear infinite}
+@keyframes route{to{stroke-dashoffset:-36}}
+.pin{animation:drop 6s cubic-bezier(.3,1.5,.5,1) infinite}
+.pn2{animation-delay:.5s}.pn3{animation-delay:1s}.pn4{animation-delay:1.5s}.pn5{animation-delay:2s}
+@keyframes drop{0%{transform:translateY(-36px);opacity:0}8%{transform:none;opacity:1}88%{opacity:1}100%{opacity:1}}
+.ring{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+.rg2{animation-delay:.8s}.rg3{animation-delay:1.6s}
+@keyframes ring{0%{transform:scale(.4);opacity:.8}100%{transform:scale(2.2);opacity:0}}
+.note{transform-box:fill-box;transform-origin:center;animation:note 7s ease-in-out infinite}
+@keyframes note{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-1deg) translateY(-6px)}}
+</style>
+<rect width="1280" height="360" fill="#fcf5e7"/>
+<rect x="664" y="28" width="592" height="304" rx="22" fill="#fbefdd"/><rect x="680" y="40" width="560" height="290" fill="url(#mdots)" opacity="1"/>
+<path d="M742 250 L842 166 L952 226 L1060 128 L1160 196" fill="none" stroke="#d59874" stroke-width="4" stroke-linecap="round" class="route"/>
+<ellipse cx="742" cy="250" rx="9" ry="3.5" fill="#000" opacity=".12"/><g class="pin pn1"><g transform="translate(742 244)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g></g><ellipse cx="842" cy="166" rx="9" ry="3.5" fill="#000" opacity=".12"/><circle class="ring rg2" cx="842" cy="166" r="16" fill="none" stroke="#b33f2e" stroke-width="2.5"/><g class="pin pn2"><g transform="translate(842 160)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g></g><ellipse cx="952" cy="226" rx="9" ry="3.5" fill="#000" opacity=".12"/><g class="pin pn3"><g transform="translate(952 220)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g></g><ellipse cx="1060" cy="128" rx="9" ry="3.5" fill="#000" opacity=".12"/><circle class="ring rg1" cx="1060" cy="128" r="16" fill="none" stroke="#b33f2e" stroke-width="2.5"/><g class="pin pn4"><g transform="translate(1060 122)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g></g><ellipse cx="1160" cy="196" rx="9" ry="3.5" fill="#000" opacity=".12"/><g class="pin pn5"><g transform="translate(1160 190)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g></g><g class="note" filter="url(#msd)"><rect x="1050" y="236" width="170" height="86" rx="8" fill="#fff"/>
+<rect x="1110" y="228" width="50" height="16" fill="#f1dac4" opacity=".9"/>
+<text x="1070" y="270" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" font-weight="800" fill="#2d1d17">今日探店</text><rect x="1070" y="282" width="120" height="7" rx="3.5" fill="#f1dac4"/><rect x="1070" y="298" width="84" height="7" rx="3.5" fill="#f1dac4"/></g>
+<g class="r1"><g transform="translate(86 92)"><path d="M0-30c-9 0-16 7-16 16 0 12 16 28 16 28s16-16 16-28c0-9-7-16-16-16z" fill="#b33f2e"/><circle cx="0" cy="-15" r="6" fill="#fcf5e7"/></g>
+<text x="112" y="87" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="800" fill="#b33f2e" letter-spacing="4">MCD CHINA MAP</text></g>
+<text x="70" y="164" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="900" fill="#2d1d17" class="r2" textLength="324" lengthAdjust="spacingAndGlyphs">把麦当劳吃成</text>
+<text x="70" y="228" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="54" font-weight="900" fill="#b33f2e" class="r2" textLength="324" lengthAdjust="spacingAndGlyphs">一张中国地图</text>
+<text x="72" y="268" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#8a6a58" class="r3">找门店、看实景照片，把每一餐拼成手账</text>
+<g class="r4"><rect x="72" y="288" width="178" height="32" rx="16" fill="#fff" stroke="#ead2bb" stroke-width="1.5"/>
+<text x="161" y="309.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#b33f2e" text-anchor="middle">9,276 条公开门店资料</text>
+<rect x="260" y="288" width="126" height="32" rx="16" fill="#fff" stroke="#ead2bb" stroke-width="1.5"/>
+<text x="323" y="309.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#b33f2e" text-anchor="middle">31 家精选门店</text>
+<rect x="396" y="288" width="96" height="32" rx="16" fill="#fff" stroke="#ead2bb" stroke-width="1.5"/>
+<text x="444" y="309.4" font-family="'PingFang SC','Hiragino Sans GB','Noto Sans CJK SC','Source Han Sans SC','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="15" font-weight="500" fill="#b33f2e" text-anchor="middle">21 座城市</text></g>
+</svg>
