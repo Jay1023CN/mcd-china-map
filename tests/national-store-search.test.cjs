@@ -69,3 +69,57 @@ test('simplified and traditional queries retrieve the same real Macau and Taiwan
     assert.ok(original[0].name.includes(traditional==='台中學士'?'學士':'科學館'));
   }
 });
+
+test('search uses observed full city labels without changing display, exact store names or province scope',()=>{
+  const index=S.createIndex([
+    {id:'a1',name:'示例甲餐厅',city:'北京',catalog_city:'北京市',province_code:'110000'},
+    {id:'a2',name:'示例乙餐厅',city:'北京',catalog_city:'北京',province_code:'110000'},
+    {id:'b',name:'示例丙餐厅',city:'北京',catalog_city:'北京',province_code:'990000'},
+    {id:'h',name:'示例香港餐厅',city:'香港',catalog_city:'香港',province_code:'810000'},
+    {id:'x',name:'示例丁餐厅',city:'恩施土家族苗族自治州',catalog_city:'恩施土家族苗族自治州',province_code:'420000'},
+    {id:'invalid',name:'示例戊餐厅',city:'北京',catalog_city:'深圳市',province_code:'990000'},
+  ]);
+  const ids=options=>index.filter(options).map(s=>s.id);
+  assert.deepEqual(ids({query:'北京市'}),['a1','a2']);
+  assert.deepEqual(ids({query:'北京',province_code:'110000'}),['a1','a2']);
+  assert.deepEqual(ids({query:'北京市 乙'}),['a2']);
+  assert.deepEqual(ids({query:'北京市',province_code:'990000'}),[]);
+  assert.deepEqual(ids({query:'深圳市'}),[]);
+  assert.deepEqual(ids({query:'香港市'}),[]);
+  assert.deepEqual(ids({query:'恩施土家族苗族自治州市'}),[]);
+  assert.deepEqual(ids({query:'恩施土家族苗族自治州'}),['x']);
+  assert.deepEqual(ids({query:'beijing'}),[]);
+  assert.equal(index.find('北京市'),null,'city aliases are not store names');
+  assert.equal(index.get('a1').city,'北京');
+  assert.equal(S.candidate(index.get('a1')).city,'北京');
+  assert.equal(S.candidate(index.get('a1')).catalog_city,undefined);
+  const subset=S.createIndex([{id:'featured',name:'示例精选餐厅',city:'北京',province_code:'110000',featured:true}],index.cityLabelsFor);
+  assert.deepEqual(subset.filter({query:'北京市',featured:true}).map(s=>s.id),['featured']);
+  const otherProvince=S.createIndex([{id:'other',name:'示例精选餐厅',city:'北京',province_code:'990000'}],index.cityLabelsFor);
+  assert.equal(otherProvince.search('北京市').total,0);
+});
+
+test('every observed original city name finds all actual catalog rows after the map shortens labels',()=>{
+  const catalog=JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname,'../assets/data/national-store-directory.json'),'utf8'));
+  const projected=catalog.stores.map((store,index)=>({...store,
+    id:store.id || 'curated:'+index,official_name:store.name,name:(store.featured_name || store.name).replace(/EC(?:O)?\d{4,}/gi,''),
+    aliases:[...(store.aliases || []),store.name],
+    catalog_city:store.city,city:store.city.replace(/市$/,''),code:store.code || 'catalog:'+store.name}));
+  const index=S.createIndex(projected);
+  const groups=new Map();
+  for(const store of projected){
+    const key=store.province_code+'\0'+store.city;
+    if(!groups.has(key))groups.set(key,{province_code:store.province_code,city:store.city,labels:new Set(),ids:[]});
+    const group=groups.get(key);group.labels.add(store.catalog_city);group.ids.push(store.id);
+  }
+  assert.ok(groups.size>300);
+  for(const group of groups.values()){
+    const scope={province_code:group.province_code,city:group.city};
+    const expected=[...group.ids].sort();
+    for(const label of group.labels){
+      assert.deepEqual(index.filter({...scope,query:label}).map(s=>s.id).sort(),expected,
+        group.province_code+' '+label);
+    }
+  }
+  assert.equal(index.size,catalog.stores.length);
+});

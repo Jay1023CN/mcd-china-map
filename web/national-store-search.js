@@ -5,6 +5,7 @@
   'use strict';
   const normalize=value=>typeof value==='string'?chinese.fold(value.normalize('NFKC')).trim().toLowerCase().replace(/\s+/g,' '):'';
   const cityKey=value=>normalize(value).replace(/市$/,'');
+  const cityGroupKey=store=>(store.province_code || '')+'\0'+cityKey(store.city);
   const clean=(value,max)=>typeof value==='string'?value.trim().slice(0,max):'';
   function project(value){
     if(!value || typeof value!=='object' || !clean(value.name,200) || !clean(value.city,120))return null;
@@ -13,6 +14,8 @@
     const item={id,code:id,name:clean(value.name,200),city:clean(value.city,120),country_code:'CN',
       address:clean(value.address,500),source:clean(value.source,60),source_url:clean(value.source_url,1000),featured:value.featured===true};
     if(/^\d{6}$/.test(value.province_code || ''))item.province_code=value.province_code;
+    const catalogCity=clean(value.catalog_city,120);
+    if(catalogCity && cityKey(catalogCity)===cityKey(item.city))item.catalog_city=catalogCity;
     for(const field of ['district','short_description','search_keyword','featured_name','locator_name','official_name','locality_note','record_kind','operator_name','brand_name_source_url','tax_registration_id','tax_registered_name','tax_status','tax_source_url','tax_checked_at',
       'venue_address','venue_location','venue_source_url','venue_checked_at','venue_hours','venue_match_method','license_address',
       'iam_address','iam_source_url','iam_checked_at','iam_match_method','merchant_name','merchant_source_url','merchant_checked_at',
@@ -34,24 +37,38 @@
     }
     return item;
   }
-  function createIndex(catalog){
+  function createIndex(catalog,referenceCityLabels=()=>[]){
     const raw=Array.isArray(catalog)?catalog:catalog?.stores;
     if(!Array.isArray(raw))throw new TypeError('门店目录格式无效');
-    const byId=new Map(),cityCounts=new Map(),exactNames=new Map(),rows=[];
+    const byId=new Map(),cityCounts=new Map(),exactNames=new Map(),cityLabels=new Map(),rows=[];
     for(const value of raw){
       const store=project(value);
       if(!store || byId.has(store.id))continue;
       byId.set(store.id,store);
       const key=cityKey(store.city),prior=cityCounts.get(key);
+      // Preserve source city labels even when the UI uses short names. A
+      // catalog can contain both short and full names for the same city.
+      // Only share observed labels within its province, never invent 市.
+      const cityGroup=cityGroupKey(store);
+      if(!cityLabels.has(cityGroup))cityLabels.set(cityGroup,new Set());
+      const observedLabels=cityLabels.get(cityGroup);
+      observedLabels.add(normalize(store.city));
+      if(store.catalog_city)observedLabels.add(normalize(store.catalog_city));
+      for(const label of referenceCityLabels(store)){
+        if(cityKey(label)===key)observedLabels.add(normalize(label));
+      }
       cityCounts.set(key,{city:prior?.city || store.city,province_code:store.province_code || prior?.province_code || '',count:(prior?.count || 0)+1});
       const labels=[store.name,store.featured_name,store.locator_name,...store.aliases].filter(Boolean);
       for(const label of new Set(labels.map(normalize))){
         if(!exactNames.has(label))exactNames.set(label,[]);
         exactNames.get(label).push(store);
       }
-      rows.push({store,city:key,text:normalize([store.name,store.city,store.address,store.district,store.short_description,
+      rows.push({store,city:key,cityGroup,text:normalize([store.name,store.city,store.address,store.district,store.short_description,
         store.featured_name,store.locator_name,store.official_name,store.locality_note,store.search_keyword,...store.aliases,...store.tags].filter(Boolean).join(' '))});
     }
+    // All records in a city can be found by a known full city name, even
+    // if an individual record uses only its short spelling.
+    for(const row of rows)row.text+=' '+Array.from(cityLabels.get(row.cityGroup)).join(' ');
     function filtered(options={}){
       if(typeof options==='string')options={query:options};
       const query=normalize(options.query),terms=query.split(' ').filter(Boolean),city=cityKey(options.city);
@@ -78,6 +95,7 @@
     }
     return Object.freeze({size:byId.size,search,filter:filtered,find,get:id=>byId.get(id) || null,
       cities:()=>Array.from(cityCounts.values()).sort((a,b)=>a.city.localeCompare(b.city,'zh-CN')),
+      cityLabelsFor:store=>Array.from(cityLabels.get(cityGroupKey(store)) || []),
       coverage:catalog?.coverage || null});
   }
   function candidate(store){

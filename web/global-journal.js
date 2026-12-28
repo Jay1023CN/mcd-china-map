@@ -10,7 +10,7 @@
   const catalogStores=(data.national_catalog?.stores || data.stores).map((store,index)=>({...store,
     id:store.id || 'curated:'+index,official_name:store.name,name:(store.featured_name || store.name).replace(/EC(?:O)?\d{4,}/gi,''),
     aliases:[...(store.aliases || []),store.name],
-    city:store.city.replace(/市$/,''),code:store.code || 'catalog:'+store.name}));
+    catalog_city:store.city,city:store.city.replace(/市$/,''),code:store.code || 'catalog:'+store.name}));
   const catalogIndex=window.NationalStoreSearch.createIndex(catalogStores);
   const publicStoreCandidates=catalogStores.map(store=>({...store,catalog_source:store.source,source:'manual'}));
   const $ = id => document.getElementById(id);
@@ -372,7 +372,7 @@
     const options={query:storeQuery,city:storeCity,province_code:storeProvince};
     const ids=stores.length>500?new Set(catalogIndex.filter(options).map(store=>store.id)):new Set();
     const others=stores.length>500?stores.filter(store=>!catalogIndex.get(store.id || store.code)):stores;
-    const index=window.NationalStoreSearch.createIndex(others.map((store,i)=>({...store,id:store.id || store.code || 'curated:'+i})));
+    const index=window.NationalStoreSearch.createIndex(others.map((store,i)=>({...store,id:store.id || store.code || 'curated:'+i})),catalogIndex.cityLabelsFor);
     for(const store of index.filter(options))ids.add(store.id);
     return stores.filter((store,i)=>ids.has(store.id || store.code || 'curated:'+i));
   }
